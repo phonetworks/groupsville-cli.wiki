@@ -1,17 +1,24 @@
 * groupsville init => creates a folder structure (with web recipe)
---web
---api
---full
+
+ --web
+
+ --api
+
+ --full
 
 * groupsville config
+
 -- graphjs'den mi cekecek, kendi mi serve edecek burdan.
 
 * groupsville build => builds the md files into html
 
 
 * groupsville preview
+
 --web
+
 --api
+
 --full
 
 * groupsville run
